@@ -1,0 +1,6 @@
+/data/raw/
+*.zip
+.env
+.env.*
+!.env.example
+Thumbs.db
